@@ -1,1 +1,1 @@
-* [Android更新履歴](https://github.com/TenpoApp/iOS)
+* [Android更新履歴](https://github.com/TenpoApp/Android)
